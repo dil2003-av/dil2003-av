@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # dilmikaushalya/README.md
 <h1 align="center">Hi 👋, I'm Dilmi Kaushalya</h1>
 <h1 align="center">
